@@ -1,2 +1,2 @@
 # busybox
-Repository for Entando's busybox image
+Repository for Villanova's busybox image
